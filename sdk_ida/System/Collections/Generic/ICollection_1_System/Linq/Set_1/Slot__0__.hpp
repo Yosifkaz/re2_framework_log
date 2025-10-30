@@ -1,0 +1,5 @@
+#pragma once
+#pragma pack(push, 1)
+class System::Collections::Generic::ICollection_1_System::Linq::Set_1::Slot__0__ {
+}; // Size: 0x0
+#pragma pack(pop)

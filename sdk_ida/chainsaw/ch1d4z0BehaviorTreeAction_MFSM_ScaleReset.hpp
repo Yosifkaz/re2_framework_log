@@ -1,0 +1,6 @@
+#pragma once
+#include ".\EnemyBehaviorTreeAction_MFSM_EnemyScaleReset.hpp"
+#pragma pack(push, 1)
+class chainsaw::ch1d4z0BehaviorTreeAction_MFSM_ScaleReset : public chainsaw::EnemyBehaviorTreeAction_MFSM_EnemyScaleReset {
+}; // Size: 0x38
+#pragma pack(pop)

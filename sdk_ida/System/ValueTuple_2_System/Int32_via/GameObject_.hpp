@@ -1,0 +1,11 @@
+#pragma once
+class via::GameObject;
+#pragma pack(push, 1)
+class System::ValueTuple_2_System::Int32_via::GameObject_ {
+public:
+    char pad_0[0x10];
+    int32_t Item1; // 0x10
+    char pad_14[0x4];
+    via::GameObject* Item2; // 0x18
+}; // Size: 0x20
+#pragma pack(pop)

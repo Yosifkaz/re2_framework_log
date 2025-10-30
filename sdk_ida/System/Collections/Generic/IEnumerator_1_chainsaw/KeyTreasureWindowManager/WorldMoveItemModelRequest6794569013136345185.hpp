@@ -1,0 +1,5 @@
+#pragma once
+#pragma pack(push, 1)
+class System::Collections::Generic::IEnumerator_1_chainsaw::KeyTreasureWindowManager::WorldMoveItemModelRequest6794569013136345185 {
+}; // Size: 0x0
+#pragma pack(pop)

@@ -1,0 +1,6 @@
+#pragma once
+#include "..\clr\ManagedObject.hpp"
+#pragma pack(push, 1)
+class via::physics::UserData : public via::clr::ManagedObject {
+}; // Size: 0x10
+#pragma pack(pop)

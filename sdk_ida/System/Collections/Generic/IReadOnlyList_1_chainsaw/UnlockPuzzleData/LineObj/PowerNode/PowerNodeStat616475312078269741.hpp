@@ -1,0 +1,5 @@
+#pragma once
+#pragma pack(push, 1)
+class System::Collections::Generic::IReadOnlyList_1_chainsaw::UnlockPuzzleData::LineObj::PowerNode::PowerNodeStat616475312078269741 {
+}; // Size: 0x0
+#pragma pack(pop)

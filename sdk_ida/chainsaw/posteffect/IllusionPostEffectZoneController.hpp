@@ -1,0 +1,26 @@
+#pragma once
+#include "..\..\via\GameObjectRef.hpp"
+#include "..\..\System\Guid.hpp"
+#include "..\AppBehaviorBase.hpp"
+#include "..\..\via\clr\ManagedObject.hpp"
+#pragma pack(push, 1)
+class chainsaw::posteffect::IllusionPostEffectZoneController : public chainsaw::AppBehaviorBase {
+public:
+    class FlagPair : public via::clr::ManagedObject {
+    public:
+        System::Guid _IllusionOnFlag; // 0x10
+        char pad_30[0x8];
+        float _EndWhiteOutDuration; // 0x38
+        char pad_3c[0xc];
+    }; // Size: 0x48
+
+    class FlagPair__ {
+    }; // Size: 0x0
+
+    float TimeCounterMargin; // 0x50
+    char pad_54[0x4];
+    chainsaw::posteffect::IllusionPostEffectZoneController::FlagPair__* _Flags; // 0x58
+    via::GameObjectRef _IllusionZoneRef; // 0x60
+    char pad_90[0x10];
+}; // Size: 0xa0
+#pragma pack(pop)

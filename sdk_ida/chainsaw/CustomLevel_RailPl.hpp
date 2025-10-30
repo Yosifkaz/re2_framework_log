@@ -1,0 +1,9 @@
+#pragma once
+#include ".\AppBehaviorBase.hpp"
+class System::String;
+#pragma pack(push, 1)
+class chainsaw::CustomLevel_RailPl : public chainsaw::AppBehaviorBase {
+public:
+    System::String* _BindKey; // 0x50
+}; // Size: 0x58
+#pragma pack(pop)

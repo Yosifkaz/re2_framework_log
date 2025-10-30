@@ -1,0 +1,5 @@
+#pragma once
+#pragma pack(push, 1)
+class System::Collections::Generic::ICollection_1_chainsaw::EnemyCommonRankParamUserData::SignActionRankNoAttac17773171903633413173 {
+}; // Size: 0x0
+#pragma pack(pop)

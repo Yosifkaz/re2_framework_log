@@ -1,0 +1,5 @@
+#pragma once
+#pragma pack(push, 1)
+class System::Collections::Generic::ICollection_1_System::Collections::Generic::KeyValuePair_2__0_System::Collect6475026807799061519 {
+}; // Size: 0x0
+#pragma pack(pop)

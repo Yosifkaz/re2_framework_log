@@ -1,0 +1,5 @@
+#pragma once
+#pragma pack(push, 1)
+class System::Collections::Generic::ICollection_1_chainsaw::GmVictoryPose::RNO_ {
+}; // Size: 0x0
+#pragma pack(pop)

@@ -1,0 +1,9 @@
+#pragma once
+class chainsaw::IGraphicsSettingAggregatable;
+#pragma pack(push, 1)
+class chainsaw::GraphicsSettingElementApplierAggregated_2_chainsaw::GraphicsSettingElementApplierFrameRate_S7512297823444860604 {
+public:
+    char pad_0[0x30];
+    chainsaw::IGraphicsSettingAggregatable* _RefAggregator; // 0x30
+}; // Size: 0x38
+#pragma pack(pop)

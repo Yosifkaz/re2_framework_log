@@ -1,0 +1,5 @@
+#pragma once
+#pragma pack(push, 1)
+class System::Collections::Generic::IEnumerator_1_System::Collections::Generic::KeyValuePair_2_System::UInt32_cha9990164435142540025 {
+}; // Size: 0x0
+#pragma pack(pop)

@@ -1,0 +1,9 @@
+#pragma once
+#include ".\AppBehaviorTreeScriptConditionBase.hpp"
+class chainsaw::CharacterContext;
+#pragma pack(push, 1)
+class chainsaw::Ch4faz0BehaviorTreeCondition_CheckSideMove : public chainsaw::AppBehaviorTreeScriptConditionBase {
+public:
+    chainsaw::CharacterContext* _Context_k__BackingField; // 0x30
+}; // Size: 0x38
+#pragma pack(pop)

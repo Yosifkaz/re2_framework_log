@@ -1,0 +1,17 @@
+#pragma once
+#include "..\Component.hpp"
+#include "..\..\System\Enum.hpp"
+#pragma pack(push, 1)
+class via::render::CubeTo2D : public via::Component {
+public:
+    class TYPE__ {
+    }; // Size: 0x0
+
+    class TYPE : public System::Enum {
+    public:
+        int32_t value__; // 0x10
+    }; // Size: 0x14
+
+    char pad_30[0x40];
+}; // Size: 0x70
+#pragma pack(pop)

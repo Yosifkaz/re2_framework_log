@@ -1,0 +1,5 @@
+#pragma once
+#pragma pack(push, 1)
+class chainsaw::character::ch1d1z1::MotionLayerIndex__ {
+}; // Size: 0x0
+#pragma pack(pop)

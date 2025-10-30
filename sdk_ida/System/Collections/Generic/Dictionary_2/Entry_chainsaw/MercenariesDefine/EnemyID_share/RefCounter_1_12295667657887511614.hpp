@@ -1,0 +1,13 @@
+#pragma once
+class share::RefCounter_1_share::PrefabController_;
+#pragma pack(push, 1)
+class System::Collections::Generic::Dictionary_2::Entry_chainsaw::MercenariesDefine::EnemyID_share::RefCounter_1_12295667657887511614 {
+public:
+    char pad_0[0x10];
+    int32_t hashCode; // 0x10
+    int32_t next; // 0x14
+    int32_t key; // 0x18
+    char pad_1c[0x4];
+    share::RefCounter_1_share::PrefabController_* value; // 0x20
+}; // Size: 0x28
+#pragma pack(pop)

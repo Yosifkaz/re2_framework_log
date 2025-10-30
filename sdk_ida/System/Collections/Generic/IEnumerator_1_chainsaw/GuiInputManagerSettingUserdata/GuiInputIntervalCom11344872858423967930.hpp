@@ -1,0 +1,5 @@
+#pragma once
+#pragma pack(push, 1)
+class System::Collections::Generic::IEnumerator_1_chainsaw::GuiInputManagerSettingUserdata::GuiInputIntervalCom11344872858423967930 {
+}; // Size: 0x0
+#pragma pack(pop)

@@ -1,0 +1,13 @@
+#pragma once
+class chainsaw::ContextID;
+class GimmickInfo;
+#pragma pack(push, 1)
+class System::Collections::Generic::Dictionary_2::Entry_chainsaw::ContextID_chainsaw::character::ch1c0z0::Ch1c0z0S13875474694320938079 {
+public:
+    char pad_0[0x10];
+    int32_t hashCode; // 0x10
+    int32_t next; // 0x14
+    chainsaw::ContextID* key; // 0x18
+    chainsaw::character::ch1c0z0::Ch1c0z0SiegeGlobalContext::GimmickInfo* value; // 0x20
+}; // Size: 0x28
+#pragma pack(pop)

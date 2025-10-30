@@ -1,0 +1,9 @@
+#pragma once
+class System::Collections::Generic::SortedList_2__0__1_;
+class _0;
+#pragma pack(push, 1)
+class System::Collections::Generic::SortedList_2::SortedListKeyEnumerator__0__1_ {
+public:
+    _0* _currentKey; // 0x0
+}; // Size: 0x8
+#pragma pack(pop)

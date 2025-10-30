@@ -1,0 +1,7 @@
+#pragma once
+#include ".\BehaviorTreeActionBase.hpp"
+#pragma pack(push, 1)
+class chainsaw::BehaviorTreeAction_WatchInt : public chainsaw::BehaviorTreeActionBase {
+    char pad_20[0x20];
+}; // Size: 0x40
+#pragma pack(pop)

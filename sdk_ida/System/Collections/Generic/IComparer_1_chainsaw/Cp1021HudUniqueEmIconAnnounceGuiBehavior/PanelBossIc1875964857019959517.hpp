@@ -1,0 +1,5 @@
+#pragma once
+#pragma pack(push, 1)
+class System::Collections::Generic::IComparer_1_chainsaw::Cp1021HudUniqueEmIconAnnounceGuiBehavior::PanelBossIc1875964857019959517 {
+}; // Size: 0x0
+#pragma pack(pop)

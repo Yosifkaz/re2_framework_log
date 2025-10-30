@@ -1,0 +1,6 @@
+#pragma once
+#include ".\GmLadderFsmAction_Base.hpp"
+#pragma pack(push, 1)
+class chainsaw::GmLadderFsmAction_Wait : public chainsaw::GmLadderFsmAction_Base {
+}; // Size: 0x38
+#pragma pack(pop)

@@ -1,0 +1,5 @@
+#pragma once
+#pragma pack(push, 1)
+class System::Collections::Generic::ICollection_1_chainsaw::gui::WeaponShortcutHudSlotGui::SlotGui::WeaponGui::Col1879510231148220920 {
+}; // Size: 0x0
+#pragma pack(pop)

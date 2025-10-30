@@ -1,0 +1,5 @@
+#pragma once
+#pragma pack(push, 1)
+class System::Collections::Generic::IEnumerator_1_via::motion::IkLeg2::EffectorCtrl_ {
+}; // Size: 0x0
+#pragma pack(pop)

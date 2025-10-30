@@ -1,0 +1,8 @@
+#pragma once
+#include ".\Ch1fcz0BehaviorTreeCondition_MFSM_Base.hpp"
+#pragma pack(push, 1)
+class chainsaw::EnemyBehaviorTreeCondition_MFSM_CheckHpRate : public chainsaw::Ch1fcz0BehaviorTreeCondition_MFSM_Base {
+public:
+    float _HpRate; // 0x38
+}; // Size: 0x3c
+#pragma pack(pop)

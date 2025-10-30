@@ -1,0 +1,5 @@
+#pragma once
+#pragma pack(push, 1)
+class System::Collections::Generic::IEnumerable_1_chainsaw::gui::WeaponShortcutHudSlotGui::SlotGui::WeaponGui::Roo7533616114245528049 {
+}; // Size: 0x0
+#pragma pack(pop)

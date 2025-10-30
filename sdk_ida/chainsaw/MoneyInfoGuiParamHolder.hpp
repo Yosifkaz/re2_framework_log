@@ -1,0 +1,10 @@
+#pragma once
+#include ".\GuiParamHolderBase.hpp"
+#pragma pack(push, 1)
+class chainsaw::MoneyInfoGuiParamHolder : public chainsaw::GuiParamHolderBase {
+public:
+    int32_t _GuiType_k__BackingField; // 0x10
+    float _HudDispTime; // 0x14
+    float _DrumRollAnimeFrame; // 0x18
+}; // Size: 0x1c
+#pragma pack(pop)

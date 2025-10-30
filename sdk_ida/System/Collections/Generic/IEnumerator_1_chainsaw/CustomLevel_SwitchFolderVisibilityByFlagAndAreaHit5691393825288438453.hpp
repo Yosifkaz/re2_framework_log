@@ -1,0 +1,5 @@
+#pragma once
+#pragma pack(push, 1)
+class System::Collections::Generic::IEnumerator_1_chainsaw::CustomLevel_SwitchFolderVisibilityByFlagAndAreaHit5691393825288438453 {
+}; // Size: 0x0
+#pragma pack(pop)

@@ -1,0 +1,9 @@
+#pragma once
+class System::Collections::Generic::Dictionary_2_System::ValueTuple_2_chainsaw::character::BodyParts_chainsaw::ch2883739915296445094;
+#pragma pack(push, 1)
+class System::Collections::Generic::Dictionary_2::ValueCollection_System::ValueTuple_2_chainsaw::character::BodyP6030937372450217208 {
+public:
+    char pad_0[0x10];
+    System::Collections::Generic::Dictionary_2_System::ValueTuple_2_chainsaw::character::BodyParts_chainsaw::ch2883739915296445094* _dictionary; // 0x10
+}; // Size: 0x18
+#pragma pack(pop)

@@ -1,0 +1,5 @@
+#pragma once
+#pragma pack(push, 1)
+class System::Collections::Generic::DefaultComparer_1_via::effect::script::EPVExpertDestructionData::DestructionE4005315817691061471 {
+}; // Size: 0x0
+#pragma pack(pop)

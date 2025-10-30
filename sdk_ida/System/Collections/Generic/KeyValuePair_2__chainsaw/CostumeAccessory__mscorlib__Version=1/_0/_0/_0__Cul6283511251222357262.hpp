@@ -1,0 +1,5 @@
+#pragma once
+#pragma pack(push, 1)
+class System::Collections::Generic::KeyValuePair_2__chainsaw::CostumeAccessory__mscorlib__Version=1::_0::_0::_0__Cul6283511251222357262 {
+}; // Size: 0x0
+#pragma pack(pop)

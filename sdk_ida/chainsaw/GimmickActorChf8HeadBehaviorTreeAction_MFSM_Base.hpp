@@ -1,0 +1,9 @@
+#pragma once
+#include ".\GimmickActorBehaviorTreeAction_MFSM_Base.hpp"
+class chainsaw::GimmickActorChf8HeadUpdater;
+#pragma pack(push, 1)
+class chainsaw::GimmickActorChf8HeadBehaviorTreeAction_MFSM_Base : public chainsaw::GimmickActorBehaviorTreeAction_MFSM_Base {
+public:
+    chainsaw::GimmickActorChf8HeadUpdater* _CharacterUpdater_k__BackingField; // 0x28
+}; // Size: 0x30
+#pragma pack(pop)

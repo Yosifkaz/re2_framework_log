@@ -1,0 +1,10 @@
+#pragma once
+#include ".\PlayerBehaviorTreeCondition_MFSM_Base.hpp"
+class chainsaw::PartnerHeadUpdater;
+#pragma pack(push, 1)
+class chainsaw::PartnerBehaviorTreeCondition_MFSM_CheckPartnerState : public chainsaw::PlayerBehaviorTreeCondition_MFSM_Base {
+public:
+    chainsaw::PartnerHeadUpdater* _PartnerHead_k__BackingField; // 0x40
+    uint64_t _State; // 0x48
+}; // Size: 0x50
+#pragma pack(pop)

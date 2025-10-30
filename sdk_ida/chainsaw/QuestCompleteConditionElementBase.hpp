@@ -1,0 +1,8 @@
+#pragma once
+#include ".\AppObjectBase.hpp"
+#pragma pack(push, 1)
+class chainsaw::QuestCompleteConditionElementBase : public chainsaw::AppObjectBase {
+public:
+    int32_t _Kind_k__BackingField; // 0x10
+}; // Size: 0x14
+#pragma pack(pop)

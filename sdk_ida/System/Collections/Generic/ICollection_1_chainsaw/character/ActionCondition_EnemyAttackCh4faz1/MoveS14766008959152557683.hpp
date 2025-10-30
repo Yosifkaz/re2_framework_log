@@ -1,0 +1,5 @@
+#pragma once
+#pragma pack(push, 1)
+class System::Collections::Generic::ICollection_1_chainsaw::character::ActionCondition_EnemyAttackCh4faz1::MoveS14766008959152557683 {
+}; // Size: 0x0
+#pragma pack(pop)

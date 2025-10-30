@@ -1,0 +1,5 @@
+#pragma once
+#pragma pack(push, 1)
+class System::Collections::Generic::IDictionary_2__0_share::RefCounter_1__1__ {
+}; // Size: 0x0
+#pragma pack(pop)

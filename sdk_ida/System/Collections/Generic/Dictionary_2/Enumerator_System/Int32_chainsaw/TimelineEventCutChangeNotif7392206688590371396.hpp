@@ -1,0 +1,13 @@
+#pragma once
+#include "..\..\..\KeyValuePair_2_System\Int32_chainsaw\TimelineEventCutChangeNotificationBa9384287871535567822.hpp"
+class System::Collections::Generic::Dictionary_2_System::Int32_chainsaw::TimelineEventCutChangeNotificationBase12638246574183565390;
+#pragma pack(push, 1)
+class System::Collections::Generic::Dictionary_2::Enumerator_System::Int32_chainsaw::TimelineEventCutChangeNotif7392206688590371396 {
+public:
+    char pad_0[0x10];
+    System::Collections::Generic::Dictionary_2_System::Int32_chainsaw::TimelineEventCutChangeNotificationBase12638246574183565390* _dictionary; // 0x10
+    int32_t _index; // 0x18
+    int32_t _getEnumeratorRetType; // 0x1c
+    System::Collections::Generic::KeyValuePair_2_System::Int32_chainsaw::TimelineEventCutChangeNotificationBa9384287871535567822 _current; // 0x20
+}; // Size: 0x40
+#pragma pack(pop)

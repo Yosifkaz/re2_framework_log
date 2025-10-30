@@ -1,0 +1,5 @@
+#pragma once
+#pragma pack(push, 1)
+class System::Collections::Generic::ICollection_1_System::Collections::Generic::Dictionary_2::Entry_via::Language_121354444919588445 {
+}; // Size: 0x0
+#pragma pack(pop)

@@ -1,0 +1,5 @@
+#pragma once
+#pragma pack(push, 1)
+class System::Collections::Generic::IEnumerable_1_chainsaw::character::ch1d0z0::CastRayResult_ {
+}; // Size: 0x0
+#pragma pack(pop)

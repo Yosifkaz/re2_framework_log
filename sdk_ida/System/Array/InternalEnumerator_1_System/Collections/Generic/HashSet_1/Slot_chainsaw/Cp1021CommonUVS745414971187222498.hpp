@@ -1,0 +1,10 @@
+#pragma once
+class System::Collections::Generic::HashSet_1::Slot__chainsaw::Cp1021CommonUVSequenceID__System::Core__Version=113971508834224438368;
+#pragma pack(push, 1)
+class System::Array::InternalEnumerator_1_System::Collections::Generic::HashSet_1::Slot_chainsaw::Cp1021CommonUVS745414971187222498 {
+public:
+    char pad_0[0x10];
+    System::Collections::Generic::HashSet_1::Slot__chainsaw::Cp1021CommonUVSequenceID__System::Core__Version=113971508834224438368* mArray; // 0x10
+    int32_t mIndex; // 0x18
+}; // Size: 0x1c
+#pragma pack(pop)

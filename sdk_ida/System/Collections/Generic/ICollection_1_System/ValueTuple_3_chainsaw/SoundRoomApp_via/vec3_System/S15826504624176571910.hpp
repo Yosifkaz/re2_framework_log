@@ -1,0 +1,5 @@
+#pragma once
+#pragma pack(push, 1)
+class System::Collections::Generic::ICollection_1_System::ValueTuple_3_chainsaw::SoundRoomApp_via::vec3_System::S15826504624176571910 {
+}; // Size: 0x0
+#pragma pack(pop)
